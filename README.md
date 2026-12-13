@@ -6,16 +6,16 @@ An interactive Power BI dashboard developed to analyse sales performance, profit
 ## Dashboard Sheets
 
 ### 1. Executive Dashboard
-![Executive Dashboard](Executive%20Dashboard.png)
+![Sheet1_Executive Dashboard](Executive%20Dashboard.png)
 
 ### 2. Product Analysis
-![Product Analysis](Product%20Analysis.png)
+![Sheet2_Product Analysiss](Product%20Analysis.png)
 
 ### 3. Regional Analysis
-![Regional Analysis](Regional%20Analysis.png)
+![Sheet3_Regional Analysis](Regional%20Analysis.png)
 
 ### 4. Sales Performance & Business Insights
-![Sales Performance](Sales%20Performance%20and%20Business%20Insights.png)
+![Sheet4_Sales Performance and Business Insights](Sales%20Performance%20and%20Business%20Insights.png)
 
 ## Tools & Technologies
 - Microsoft Power BI
